@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1067.64" height="309.94" viewBox="0 0 1067.64 309.94">
+<g transform="translate(174.83,80.24)">
+<rect x="-174.83" y="-80.24" width="1067.64" height="309.94" fill="#ffffff"/>
+<rect x="-154.83" y="-60.24" width="219.81" height="264.77" stroke="#3b82f6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="-129.92" y="6.59" font-size="20" font-weight="normal" font-style="normal" text-decoration="none" text-anchor="start" dominant-baseline="hanging" font-family="&quot;DM Sans&quot;, -apple-system, sans-serif" fill="#374151">Doctor: Dr. Ahmed</text>
+<text x="-129.92" y="35.59" font-size="20" font-weight="normal" font-style="normal" text-decoration="none" text-anchor="start" dominant-baseline="hanging" font-family="&quot;DM Sans&quot;, -apple-system, sans-serif" fill="#374151">Patient: Afsar</text>
+<text x="-129.92" y="64.59" font-size="20" font-weight="normal" font-style="normal" text-decoration="none" text-anchor="start" dominant-baseline="hanging" font-family="&quot;DM Sans&quot;, -apple-system, sans-serif" fill="#374151">Date: 30 Aug</text>
+<text x="-129.92" y="93.59" font-size="20" font-weight="normal" font-style="normal" text-decoration="none" text-anchor="start" dominant-baseline="hanging" font-family="&quot;DM Sans&quot;, -apple-system, sans-serif" fill="#374151">Medicine: Panadol</text>
+<text x="-129.92" y="122.59" font-size="20" font-weight="normal" font-style="normal" text-decoration="none" text-anchor="start" dominant-baseline="hanging" font-family="&quot;DM Sans&quot;, -apple-system, sans-serif" fill="#374151">Quantity: 2/day</text>
+<text x="-102.95" y="-36.37" font-size="22" font-weight="bold" font-style="normal" text-decoration="none" text-anchor="start" dominant-baseline="hanging" font-family="&quot;DM Sans&quot;, -apple-system, sans-serif" fill="#374151">Prescription</text>
+<rect x="122.68" y="-57.01" width="219.81" height="264.77" stroke="#3b82f6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="152.14" y="14.81" font-size="23.38" font-weight="normal" font-style="normal" text-decoration="none" text-anchor="start" dominant-baseline="hanging" font-family="&quot;DM Sans&quot;, -apple-system, sans-serif" fill="#374151">AdmissionID</text>
+<text x="152.14" y="48.71" font-size="23.38" font-weight="normal" font-style="normal" text-decoration="none" text-anchor="start" dominant-baseline="hanging" font-family="&quot;DM Sans&quot;, -apple-system, sans-serif" fill="#374151">AdmissionDate</text>
+<text x="152.14" y="82.61" font-size="23.38" font-weight="normal" font-style="normal" text-decoration="none" text-anchor="start" dominant-baseline="hanging" font-family="&quot;DM Sans&quot;, -apple-system, sans-serif" fill="#374151">DischargeDate</text>
+<text x="165.67" y="-39.47" font-size="24.6" font-weight="bold" font-style="normal" text-decoration="none" text-anchor="start" dominant-baseline="hanging" font-family="&quot;DM Sans&quot;, -apple-system, sans-serif" fill="#374151">Admission</text>
+<rect x="400.23" y="-58.25" width="219.81" height="264.77" stroke="#3b82f6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="445.88" y="-38.76" font-size="37.6" font-weight="bold" font-style="normal" text-decoration="none" text-anchor="start" dominant-baseline="hanging" font-family="&quot;DM Sans&quot;, -apple-system, sans-serif" fill="#374151">Billing</text>
+<rect x="653" y="-55.07" width="219.81" height="264.77" stroke="#3b82f6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="699.54" y="-39.12" font-size="29.15" font-weight="bold" font-style="normal" text-decoration="none" text-anchor="start" dominant-baseline="hanging" font-family="&quot;DM Sans&quot;, -apple-system, sans-serif" fill="#374151">Assign </text>
+<text x="699.54" y="3.15" font-size="29.15" font-weight="bold" font-style="normal" text-decoration="none" text-anchor="start" dominant-baseline="hanging" font-family="&quot;DM Sans&quot;, -apple-system, sans-serif" fill="#374151">Nurse</text>
+<text x="880.81" y="217.7" font-size="13" font-family="-apple-system,Helvetica Neue,Arial,sans-serif" fill="rgba(0,0,0,0.18)" text-anchor="end">onlinewhiteboard.org</text>
+</g>
+</svg>

@@ -1,0 +1,167 @@
+// Task 1
+use cinemadb
+
+db.createCollection("movies")
+
+db.movies.insertOne({
+  title:"Inception",
+  director:"Christopher Nolan",
+  genre:"Sci-Fi",
+  release_year:2010,
+  duration:148,
+  rating:8.8,
+  ticket_price:800,
+  seats_available:25,
+  tags:["thriller","dream","heist"],
+  studio:{name:"Warner Bros",country:"USA"}
+})
+
+db.movies.insertMany([
+{
+  title:"The Dark Knight",
+  director:"Christopher Nolan",
+  genre:"Action",
+  release_year:2008,
+  duration:152,
+  rating:9.0,
+  ticket_price:900,
+  seats_available:0,
+  tags:["superhero","crime"],
+  studio:{name:"Warner Bros",country:"USA"}
+},
+{
+  title:"Parasite",
+  director:"Bong Joon-ho",
+  genre:"Thriller",
+  release_year:2019,
+  duration:132,
+  rating:8.5,
+  ticket_price:700,
+  seats_available:18,
+  tags:["drama","social"],
+  subtitles:true,
+  studio:{name:"Barunson",country:"South Korea"}
+},
+{
+  title:"Interstellar",
+  director:"Christopher Nolan",
+  genre:"Sci-Fi",
+  release_year:2014,
+  duration:169,
+  rating:8.7,
+  ticket_price:850,
+  seats_available:12,
+  tags:["space","drama","journey"],
+  studio:{name:"Paramount",country:"USA"}
+},
+{
+  title:"Spirited Away",
+  director:"Hayao Miyazaki",
+  genre:"Animation",
+  release_year:2001,
+  duration:125,
+  rating:8.6,
+  ticket_price:600,
+  seats_available:30,
+  tags:["fantasy","journey","family"],
+  subtitles:true,
+  studio:{name:"Studio Ghibli",country:"Japan"}
+},
+{
+  title:"The Godfather",
+  director:"Francis Ford Coppola",
+  genre:"Crime",
+  release_year:1972,
+  duration:175,
+  rating:9.2,
+  ticket_price:750,
+  seats_available:5,
+  tags:["mafia","drama","classic"],
+  studio:{name:"Paramount",country:"USA"}
+},
+{
+  title:"Coco",
+  director:"Lee Unkrich",
+  genre:"Animation",
+  release_year:2017,
+  duration:105,
+  rating:8.4,
+  ticket_price:650,
+  seats_available:22,
+  tags:["family","music","fantasy"],
+  studio:{name:"Pixar",country:"USA"}
+},
+{
+  title:"Joker",
+  director:"Todd Phillips",
+  genre:"Drama",
+  release_year:2019,
+  duration:122,
+  rating:8.4,
+  ticket_price:700,
+  seats_available:0,
+  tags:["crime","drama"],
+  studio:{name:"Warner Bros",country:"USA"}
+}
+])
+
+db.movies.countDocuments()
+db.getCollectionNames()
+
+// Task 2
+
+db.movies.find({rating:{$gte:8.6}},{title:1,rating:1,_id:0})
+
+db.movies.find({genre:{$in:["Sci-Fi","Animation"]},seats_available:{$gt:0}},{title:1,genre:1,_id:0})
+
+db.movies.find({release_year:{$gte:2000,$lte:2015}},{title:1,release_year:1,_id:0})
+
+db.movies.find({subtitles:true},{title:1,_id:0})
+
+// Task 3
+
+db.movies.find({tags:"drama"},{title:1,_id:0})
+
+db.movies.find({tags:{$all:["drama","journey"]}},{title:1,_id:0})
+
+db.movies.find({tags:{$size:2}},{title:1,_id:0})
+
+db.movies.find({"studio.name":"Warner Bros"},{title:1,_id:0})
+
+db.movies.find({title:/^The/},{title:1,_id:0})
+
+// Task 4
+
+db.movies.find({},{title:1,duration:1,_id:0}).sort({duration:-1}).limit(3)
+
+db.movies.find({},{title:1,_id:0}).sort({title:1}).skip(3).limit(3)
+
+db.movies.aggregate([
+ {$group:{_id:"$studio.country",movie_count:{$sum:1},avg_ticket_price:{$avg:"$ticket_price"}}},
+ {$sort:{movie_count:-1}}
+])
+
+db.movies.aggregate([
+ {$unwind:"$tags"},
+ {$group:{_id:"$tags",count:{$sum:1}}},
+ {$sort:{count:-1,_id:1}},
+ {$limit:3}
+])
+
+// Task 5
+
+db.movies.updateOne({title:"Joker"},{$set:{ticket_price:750}})
+
+db.movies.updateMany({tags:"drama"},{$inc:{ticket_price:50}})
+
+db.movies.updateOne({title:"Parasite"},{$addToSet:{tags:"oscar"}})
+
+db.movies.updateOne(
+ {title:"Dune"},
+ {$set:{director:"Denis Villeneuve",genre:"Sci-Fi",release_year:2021,ticket_price:900}},
+ {upsert:true}
+)
+
+db.movies.deleteMany({seats_available:0})
+
+db.movies.countDocuments()

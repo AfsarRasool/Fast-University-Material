@@ -1,0 +1,13 @@
+patients, 
+ward_rooms, 
+nurses, 
+labs, 
+tests, 
+medicines, 
+suppliers, 
+ambulance, 
+drivers, 
+vehicles, 
+bill, 
+
+nurse - patient = one-to-many
